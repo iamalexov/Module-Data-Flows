@@ -102,41 +102,5 @@ console.log(gryffindorHouse);
 
 
 
-/* const createPetsCard = ({firstName, lastName, pet, }) => {
-    querySelector("h3").textContent = pet;
-
-}
-
-
-function createChildElement(parentElement, tagName, textContent) {
-  const element = document.createElement(tagName);
-  element.textContent = textContent;
-  parentElement.append(element);
-  return element;
-}
-
-const createGryffindorCard = ({firstName, lastName, house}) => {
-    document.querySelector("h3").textContent = house;
-
-}
-
-
-const gryffindorHouse =[];
-const petsCard = [];
-
-for (const person of hogwarts) {
-  if (person.pet !== null)
-     
-  petsCard.push(createPetsCard(person));
-
-   if (person.house !== "Gryffindor")
-    gryffindorHouse.push(createGryffindorCard(person))
-
-
-
-}
-
-document.body.append(...petsCard);
-document.body.append(...gryffindorHouse); */
 
 
