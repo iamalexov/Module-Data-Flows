@@ -71,8 +71,7 @@ let hogwarts = [
   },
 ];
 
-const gryffindorHouse =[];
-const petsCard = [];
+
 
 
 
@@ -88,15 +87,27 @@ function createGriffyndorCard(person) {
   );
 }
 
+/* 
+const gryffindorHouse =[];
+const petsCard = []; */
 
-for (const person of hogwarts) {
+/* for (const person of hogwarts) {
   if (person.pet !== null)
      
   petsCard.push(ceatePetsCard(person));
 
    if (person.house === "Gryffindor")
     gryffindorHouse.push(createGriffyndorCard(person))
-  }
+  } */
+
+  const petsCard = hogwarts.filter(person => person.pet !== null)
+  .map(person => createGriffyndorCard(person));
+
+
+   const gryffindorHouse = hogwarts.filter(person => person.house === "Gryffindor")
+  .map(person => ceatePetsCard(person));
+
+
 console.log(petsCard);
 console.log(gryffindorHouse);
 
