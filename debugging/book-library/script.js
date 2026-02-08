@@ -82,10 +82,11 @@ function render() {
     }
     changeBut.innerText = readStatus;
 
-    changeBut.addEventListener("click", function () {
-      myLibrary[i].check = !myLibrary[i].check;
-      render();
-    });
+    changeBut.addEventListener("click", function (event) {
+  const index = event.target.dataset.index;
+  myLibrary[index].check = !myLibrary[index].check;
+  render();
+});
 
     //add delete button to every row and render again
     let delButton = document.createElement("button");
