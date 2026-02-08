@@ -94,10 +94,12 @@ function render() {
     deleteCell.appendChild(delButton);
     delButton.className = "btn btn-warning";
     delButton.innerHTML = "Delete";
-    delButton.addEventListener("click", function () {
-      alert(`You've deleted title: ${myLibrary[i].title}`);
-      myLibrary.splice(i, 1);
-      render();
-    });
+    delButton.addEventListener("click", function (event) {
+  const index = event.target.dataset.index;
+  alert(`You've deleted title: ${myLibrary[index].title}`);
+  myLibrary.splice(index, 1);
+  render();
+});
+
   }
 }
