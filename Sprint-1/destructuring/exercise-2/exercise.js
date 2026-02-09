@@ -70,3 +70,48 @@ let hogwarts = [
     occupation: "Teacher",
   },
 ];
+
+
+
+
+
+function ceatePetsCard(person) {
+  return(
+    `${person.firstName} has ${person.pet}.`
+  );
+}
+
+function createGriffyndorCard(person) {
+  return(
+    `${person.firstName} from ${person.house}.`
+  );
+}
+
+/* 
+const gryffindorHouse =[];
+const petsCard = []; */
+
+/* for (const person of hogwarts) {
+  if (person.pet !== null)
+     
+  petsCard.push(ceatePetsCard(person));
+
+   if (person.house === "Gryffindor")
+    gryffindorHouse.push(createGriffyndorCard(person))
+  } */
+
+  const petsCard = hogwarts.filter(person => person.pet !== null)
+  .map(person => createGriffyndorCard(person));
+
+
+   const gryffindorHouse = hogwarts.filter(person => person.house === "Gryffindor")
+  .map(person => ceatePetsCard(person));
+
+
+console.log(petsCard);
+console.log(gryffindorHouse);
+
+
+
+
+
