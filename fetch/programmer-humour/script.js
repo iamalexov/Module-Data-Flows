@@ -10,6 +10,7 @@ async function humorApiParam () {
         }
         const data = await response.json();
         console.log(data);
+        
         let imgElement = document.getElementById("comic-img");
         imgElement.src = data.img;
         imgElement.alt = data.alt;
